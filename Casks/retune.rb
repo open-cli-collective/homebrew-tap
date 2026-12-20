@@ -1,6 +1,6 @@
 cask "retune" do
-  version "0.3.85"
-  sha256 "f7f17555bc9d24929d2daf5be143d04db6f70106706a5283facc108bc57a8d11"
+  version "0.3.86"
+  sha256 "a30dffc4c5de09745ab44d82d79ca96291563746dd185be8c8e3e4372e834836"
 
   url "https://github.com/open-cli-collective/Retune/releases/download/v#{version}/Retune-#{version}-aarch64.zip"
   name "Retune"
