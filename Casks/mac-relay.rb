@@ -1,6 +1,6 @@
 cask "mac-relay" do
-  version "0.1.2"
-  sha256 "7804469f0b6761c09a26f05ac4e7e0886ed936f2140a72ad7b35f3dcb67c4d29"
+  version "0.1.3"
+  sha256 "2bfe9bf190ca9d33cd60b8186353f5b7c1c9e4663201dbbd1661328b3488d529"
 
   url "https://github.com/open-cli-collective/mac-relay/releases/download/v#{version}/Mac-Relay-#{version}-macos-arm64.zip"
   name "Mac Relay"
